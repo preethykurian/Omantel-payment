@@ -4,3 +4,5 @@ display bill
 read dsicount %
 bill=bill-discount
 print revised 
+read privilege
+revise hotel plans/offers
